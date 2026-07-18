@@ -1,0 +1,298 @@
+{
+  "brand": {
+    "name": "YunCha",
+    "tagline": "Trà thơm, vị đượm",
+    "phone": "0868002403",
+    "phoneDisplay": "0868 002 403",
+    "email": "hello@yuncha.vn",
+    "address": "149 Đường số 1, Phường Bình Trị Đông, TP. HCM",
+    "hours": "Thứ 2-7: 8:00-20:00. Chủ nhật: 9:00-18:00",
+    "freeShipAt": 199000
+  },
+  "nav": [
+    { "label": "Trang chủ", "href": "index.html" },
+    {
+      "label": "Cửa hàng",
+      "href": "pages/shop.html",
+      "children": [
+        {
+          "title": "🍶 Dòng kombucha 330ml",
+          "links": [
+            { "label": "🍍 Dứa Mật Hoa Nhài", "href": "pages/product.html?id=dua-nhai" },
+            { "label": "🥭 Xoài Chanh Dây", "href": "pages/product.html?id=xoai-chanh-day" },
+            { "label": "🐉 Thanh Long Vải", "href": "pages/product.html?id=thanh-long-vai" },
+            { "label": "💜 Oải Hương Việt Quất", "href": "pages/product.html?id=oai-huong-viet-quat" }
+          ]
+        },
+        {
+          "title": "🎁 Combo và quà tặng",
+          "links": [
+            { "label": "Combo thử 4 vị", "href": "pages/combo.html#combo-4-vi" },
+            { "label": "Hộp quà 6 chai", "href": "pages/combo.html#hop-qua-6-chai" },
+            { "label": "Thùng 12 chai", "href": "pages/combo.html#thung-12-chai" },
+            { "label": "Theo dõi định kỳ", "href": "pages/combo.html" }
+          ]
+        },
+        {
+          "title": "ℹ️ Về YunCha",
+          "links": [
+            { "label": "Câu chuyện thương hiệu", "href": "pages/about.html" },
+            { "label": "Quy trình lên men", "href": "pages/about.html#process" },
+            { "label": "Linh vật Mén", "href": "pages/about.html" },
+            { "label": "Blog kiến thức trà", "href": "pages/blog/index.html" }
+          ]
+        }
+      ]
+    },
+    { "label": "Giới thiệu", "href": "pages/about.html" },
+    { "label": "Blog", "href": "pages/blog/index.html" },
+    { "label": "Liên hệ", "href": "pages/contact.html" }
+  ],
+  "hero": {
+    "eyebrow": "Kombucha lên men thủ công",
+    "title": "YunCha cho những ngày cần vị tươi",
+    "description": "Trà lên men từ lá trà, trái cây bản địa và thời gian chậm.",
+    "primaryCta": "Mua ngay",
+    "secondaryCta": "Xem quy trình",
+    "image": "assets/images/hero-slide-2.jpg",
+    "slides": [
+      {
+        "eyebrow": "Trà lên men thủ công - Chai 330ml",
+        "title": "YunCha",
+        "emphasis": "Trà thơm, vị đượm",
+        "description": "Kombucha thủ công từ lá trà và trái cây bản địa. Vị tươi, gas nhẹ và dễ uống mỗi ngày.",
+        "primaryCta": "Khám phá ngay",
+        "primaryHref": "pages/shop.html",
+        "secondaryCta": "Câu chuyện YunCha",
+        "secondaryHref": "pages/about.html",
+        "image": "assets/images/hero-slide-2.jpg"
+      },
+      {
+        "eyebrow": "Dứa mật - Xoài - Thanh long - Oải hương",
+        "title": "4 vị kombucha",
+        "emphasis": "Đặc trưng bản địa",
+        "description": "Mỗi chai là một lớp hương vị riêng, từ chua ngọt thanh mát đến thảo mộc nhẹ nhàng.",
+        "primaryCta": "Chọn vị yêu thích",
+        "primaryHref": "pages/shop.html",
+        "secondaryCta": "Tìm hiểu thêm",
+        "secondaryHref": "pages/about.html#process",
+        "image": "assets/images/hero-slide-3.jpg"
+      },
+      {
+        "eyebrow": "Tự nhiên - Lên men chậm",
+        "title": "Thuần khiết",
+        "emphasis": "Từ thiên nhiên",
+        "description": "Nguyên liệu chọn lọc, công thức gọn và từng mẻ được theo dõi để giữ vị ổn định.",
+        "primaryCta": "Đặt hàng ngay",
+        "primaryHref": "pages/shop.html",
+        "secondaryCta": "Đọc blog",
+        "secondaryHref": "pages/blog/index.html",
+        "image": "assets/images/hero-slide-1.jpg"
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "dua-nhai",
+      "name": "Kombucha Dứa Mật Hoa Nhài",
+      "shortName": "Dứa Mật Hoa Nhài",
+      "flavor": "Dứa, mật ong, hoa nhài",
+      "price": 75000,
+      "compareAt": 90000,
+      "volume": "330ml",
+      "category": "kombucha",
+      "image": "assets/images/lemon-bottle.jpg",
+      "color": "#f2b84b",
+      "description": "Vị chua ngọt sáng, hương nhài nhẹ và hậu vị mật dịu. Hợp với bữa trưa hoặc sau khi vận động.",
+      "notes": ["Thơm trái cây vàng", "Lên men nhẹ", "Uống ngon khi lạnh"],
+      "ingredients": "Trà xanh, trà đen, men kombucha, dứa, mật ong, hoa nhài, đường mía.",
+      "storage": "Bảo quản lạnh 2-8 độ C. Dùng ngon nhất trong 3 ngày sau khi mở nắp."
+    },
+    {
+      "id": "xoai-chanh-day",
+      "name": "Kombucha Xoài Chanh Dây",
+      "shortName": "Xoài Chanh Dây",
+      "flavor": "Xoài chín, chanh dây",
+      "price": 75000,
+      "compareAt": 0,
+      "volume": "330ml",
+      "category": "kombucha",
+      "image": "assets/images/mango-bottle.jpg",
+      "color": "#df8f2d",
+      "description": "Hương xoài tròn đầy hơn, chanh dây giữ độ tươi và cân bằng vị ngọt. Dễ uống cho người mới bắt đầu.",
+      "notes": ["Nhiệt đới", "Chua ngọt rõ", "Hợp uống với đá"],
+      "ingredients": "Trà đen, men kombucha, xoài, chanh dây, đường mía.",
+      "storage": "Bảo quản lạnh 2-8 độ C. Lắc nhẹ trước khi uống."
+    },
+    {
+      "id": "thanh-long-vai",
+      "name": "Kombucha Thanh Long Vải",
+      "shortName": "Thanh Long Vải",
+      "flavor": "Thanh long đỏ, vải",
+      "price": 75000,
+      "compareAt": 0,
+      "volume": "330ml",
+      "category": "kombucha",
+      "image": "assets/images/hero-kombucha.jpg",
+      "color": "#c84264",
+      "description": "Màu đỏ tự nhiên, vị vải thanh và thanh long mềm. Một chai nhẹ nhàng cho buổi chiều nóng.",
+      "notes": ["Sắc đỏ tự nhiên", "Vị vải dịu", "Hậu vị mềm"],
+      "ingredients": "Trà xanh, men kombucha, thanh long đỏ, vải, đường mía.",
+      "storage": "Bảo quản lạnh và tránh nắng trực tiếp."
+    },
+    {
+      "id": "oai-huong-viet-quat",
+      "name": "Kombucha Oải Hương Việt Quất",
+      "shortName": "Oải Hương Việt Quất",
+      "flavor": "Oải hương, việt quất",
+      "price": 75000,
+      "compareAt": 0,
+      "volume": "330ml",
+      "category": "kombucha",
+      "image": "assets/images/lavender-drink.jpg",
+      "color": "#7656a6",
+      "description": "Hương thảo mộc thanh, vị việt quất chua nhẹ. Hợp với người thích đồ uống tinh tế và ít ngọt.",
+      "notes": ["Thảo mộc", "Ít ngọt", "Hương vị thư thái"],
+      "ingredients": "Trà đen, men kombucha, việt quất, oải hương, đường mía.",
+      "storage": "Bảo quản lạnh 2-8 độ C. Mở nắp chậm vì sản phẩm có gas tự nhiên."
+    }
+  ],
+  "bundles": [
+    {
+      "id": "combo-4-vi",
+      "name": "Combo Thử 4 Vị",
+      "price": 260000,
+      "compareAt": 300000,
+      "image": "assets/images/bottles-lineup.jpg",
+      "description": "Mỗi vị 1 chai 330ml, phù hợp để thử lần đầu hoặc làm quà nhỏ.",
+      "items": ["Dứa Mật Hoa Nhài", "Xoài Chanh Dây", "Thanh Long Vải", "Oải Hương Việt Quất"],
+      "cart": [
+        { "id": "dua-nhai", "qty": 1 },
+        { "id": "xoai-chanh-day", "qty": 1 },
+        { "id": "thanh-long-vai", "qty": 1 },
+        { "id": "oai-huong-viet-quat", "qty": 1 }
+      ]
+    },
+    {
+      "id": "hop-qua-6-chai",
+      "name": "Hộp Quà 6 Chai",
+      "price": 390000,
+      "compareAt": 450000,
+      "image": "assets/images/hero-kombucha.jpg",
+      "description": "Hộp quà có thiệp viết tay, chọn vị theo gu người nhận.",
+      "items": ["2 chai vị bạn chọn", "4 chai mix theo mùa", "Thiệp tặng kèm"],
+      "cart": [
+        { "id": "dua-nhai", "qty": 2 },
+        { "id": "xoai-chanh-day", "qty": 2 },
+        { "id": "thanh-long-vai", "qty": 1 },
+        { "id": "oai-huong-viet-quat", "qty": 1 }
+      ]
+    },
+    {
+      "id": "thung-12-chai",
+      "name": "Thùng 12 Chai",
+      "price": 840000,
+      "compareAt": 900000,
+      "image": "assets/images/bottles-lineup.jpg",
+      "description": "Dành cho văn phòng, gia đình hoặc lịch uống hằng tuần.",
+      "items": ["12 chai 330ml", "Mix vị tùy chọn", "Miễn phí vận chuyển nội thành"],
+      "cart": [
+        { "id": "dua-nhai", "qty": 3 },
+        { "id": "xoai-chanh-day", "qty": 3 },
+        { "id": "thanh-long-vai", "qty": 3 },
+        { "id": "oai-huong-viet-quat", "qty": 3 }
+      ]
+    }
+  ],
+  "process": [
+    {
+      "number": "01",
+      "image": "assets/images/lemon-bottle.jpg",
+      "title": "Chọn trà và trái cây",
+      "body": "Dùng lá trà có vị sạch, kết hợp trái cây theo mùa để giữ mùi tự nhiên."
+    },
+    {
+      "number": "02",
+      "image": "assets/images/fermentation-jar.jpg",
+      "title": "Lên men chậm",
+      "body": "Quá trình lên men được theo dõi từng mẻ để vị chua, gas và độ ngọt ổn định."
+    },
+    {
+      "number": "03",
+      "image": "assets/images/bottles-lineup.jpg",
+      "title": "Chiết rót lạnh",
+      "body": "Sản phẩm hoàn thiện được đóng chai và bảo quản lạnh để giữ hương vị tươi."
+    }
+  ],
+  "posts": [
+    {
+      "id": "kombucha-la-gi",
+      "title": "Kombucha là gì?",
+      "date": "18/07/2026",
+      "image": "assets/images/fermentation-jar.jpg",
+      "excerpt": "Một cách hiểu ngắn gọn về trà lên men, SCOBY, độ gas tự nhiên và cách uống hợp lý.",
+      "body": [
+        "Kombucha là đồ uống lên men từ trà đã pha và đường. Quá trình lên men tạo nên vị chua nhẹ, độ gas tự nhiên và mùi trà đặc trưng.",
+        "YunCha tập trung vào công thức dễ uống: vị trái cây rõ, độ ngọt vừa phải và hậu vị sạch."
+      ]
+    },
+    {
+      "id": "quy-trinh-len-men",
+      "title": "Bên trong một mẻ lên men YunCha",
+      "date": "12/07/2026",
+      "image": "assets/images/bottles-lineup.jpg",
+      "excerpt": "Từ lá trà, men cái đến lúc đóng chai, mỗi bước đều ảnh hưởng đến vị cuối.",
+      "body": [
+        "Một mẻ kombucha tốt cần thời gian và nhiệt độ ổn định. Khi vị trà đã đạt, trái cây mới được thêm vào để tạo tầng hương riêng.",
+        "Sau khi chiết rót, chai được giữ lạnh để duy trì độ tươi và hạn chế lên men tiếp."
+      ]
+    },
+    {
+      "id": "chon-vi-kombucha",
+      "title": "Chọn vị YunCha theo ngày của bạn",
+      "date": "05/07/2026",
+      "image": "assets/images/lavender-drink.jpg",
+      "excerpt": "Dứa cho ngày cần tỉnh táo, xoài cho bữa vui, thanh long vải cho buổi nóng và oải hương cho lúc muốn chậm lại.",
+      "body": [
+        "Nếu bạn mới thử kombucha, Xoài Chanh Dây là lựa chọn dễ tiếp cận. Vị trái cây rõ giúp cân bằng độ chua tự nhiên.",
+        "Nếu thích đồ uống thanh và ít ngọt, Oải Hương Việt Quất sẽ hợp hơn."
+      ]
+    }
+  ],
+  "policies": {
+    "returns": {
+      "title": "Chính sách đổi trả",
+      "items": ["Hỗ trợ đổi sản phẩm lỗi hoặc bị vỡ trong quá trình vận chuyển.", "Vui lòng liên hệ trong 24 giờ từ khi nhận hàng.", "Sản phẩm đã mở nắp chỉ được hỗ trợ khi có lỗi từ nhà sản xuất."]
+    },
+    "privacy": {
+      "title": "Chính sách bảo mật",
+      "items": ["Thông tin cá nhân chỉ dùng để xử lý đơn hàng và chăm sóc khách hàng.", "YunCha không bán hoặc chia sẻ dữ liệu khách hàng cho bên thứ ba.", "Khách hàng có thể yêu cầu cập nhật hoặc xóa thông tin liên hệ."]
+    },
+    "shipping": {
+      "title": "Chính sách vận chuyển",
+      "items": ["Miễn phí vận chuyển cho đơn hàng từ 199.000đ.", "Nội thành TP. HCM giao trong 1-2 ngày làm việc.", "Sản phẩm được đóng gói giữ lạnh khi cần thiết."]
+    },
+    "payment": {
+      "title": "Phương thức thanh toán",
+      "items": ["Hỗ trợ thanh toán khi nhận hàng.", "Hỗ trợ chuyển khoản ngân hàng.", "Đơn hàng online sẽ được xác nhận qua điện thoại hoặc Zalo."]
+    },
+    "terms": {
+      "title": "Điều khoản sử dụng",
+      "items": ["Giá bán có thể thay đổi theo chương trình ưu đãi.", "Hình ảnh trên website có tính minh họa cho hương vị và phong cách sản phẩm.", "Khách hàng cần bảo quản lạnh theo hướng dẫn trên chai."]
+    }
+  },
+  "sources": [
+    {
+      "label": "Bộ ảnh kombucha trên Unsplash",
+      "url": "https://unsplash.com/s/photos/kombucha"
+    },
+    {
+      "label": "Ảnh Unsplash của Annie Spratt",
+      "url": "https://unsplash.com/photos/kombucha-bottle-with-mate-ginger-lemon-flavor-d0OnUJitzEQ"
+    },
+    {
+      "label": "Tổng quan xử lý kombucha của New York State",
+      "url": "https://agriculture.ny.gov/food-safety/kombucha-processing"
+    }
+  ]
+}

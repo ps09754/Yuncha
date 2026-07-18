@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <base href="../" />
+  <meta name="description" content="Thanh toán đơn hàng YunCha." />
+  <title>Thanh toán | YunCha</title>
+  <link rel="icon" href="assets/images/favicon.png" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua menu</a>
+  <div id="siteHeader"></div>
+  <main id="main" class="page">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Thông tin giao hàng</h1>
+        <p>YunCha sẽ gọi hoặc nhắn tin xác nhận trước khi giao.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container page-layout">
+        <form class="form-card" id="checkoutForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="fullName">Họ tên</label>
+              <input id="fullName" name="fullName" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="phone">Số điện thoại</label>
+              <input id="phone" name="phone" autocomplete="tel" required />
+            </div>
+            <div class="field full">
+              <label for="address">Địa chỉ nhận hàng</label>
+              <input id="address" name="address" autocomplete="street-address" required />
+            </div>
+            <div class="field full">
+              <label for="note">Ghi chú</label>
+              <textarea id="note" name="note" rows="4"></textarea>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Gửi đơn hàng</button>
+          </div>
+        </form>
+        <div data-render="cart-summary"></div>
+      </div>
+    </section>
+  </main>
+  <div id="siteFooter"></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

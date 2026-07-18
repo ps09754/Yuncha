@@ -1,0 +1,330 @@
+- generic [active] [ref=f20e1]:
+  - link "Bỏ qua menu" [ref=f20e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f20e3]:
+    - generic [ref=f20e5]:
+      - text: Miễn phí vận chuyển từ
+      - strong [ref=f20e6]: 199.000đ
+      - text: trong nội thành TP. HCM
+    - banner [ref=f20e7]:
+      - generic [ref=f20e8]:
+        - link "YunCha trang chủ" [ref=f20e9] [cursor=pointer]:
+          - /url: index.html
+          - img "YunCha" [ref=f20e10]
+        - generic [ref=f20e11]:
+          - button "Mở giỏ hàng" [ref=f20e12] [cursor=pointer]:
+            - generic [ref=f20e13]: "4"
+            - generic [ref=f20e16]: Giỏ hàng
+          - button "Mở menu" [ref=f20e17] [cursor=pointer]: ☰
+    - complementary "Menu mobile" [ref=f20e18]:
+      - button "Đóng menu" [ref=f20e19] [cursor=pointer]
+      - navigation [ref=f20e20]:
+        - link "Trang chủ" [ref=f20e21] [cursor=pointer]:
+          - /url: index.html
+        - link "Cửa hàng" [ref=f20e22] [cursor=pointer]:
+          - /url: pages/shop.html
+        - generic [ref=f20e23]:
+          - strong [ref=f20e24]: 🍶 Dòng kombucha 330ml
+          - link "🍍 Dứa Mật Hoa Nhài" [ref=f20e25] [cursor=pointer]:
+            - /url: pages/product.html?id=dua-nhai
+          - link "🥭 Xoài Chanh Dây" [ref=f20e26] [cursor=pointer]:
+            - /url: pages/product.html?id=xoai-chanh-day
+          - link "🐉 Thanh Long Vải" [ref=f20e27] [cursor=pointer]:
+            - /url: pages/product.html?id=thanh-long-vai
+          - link "💜 Oải Hương Việt Quất" [ref=f20e28] [cursor=pointer]:
+            - /url: pages/product.html?id=oai-huong-viet-quat
+          - strong [ref=f20e29]: 🎁 Combo và quà tặng
+          - link "Combo thử 4 vị" [ref=f20e30] [cursor=pointer]:
+            - /url: pages/combo.html#combo-4-vi
+          - link "Hộp quà 6 chai" [ref=f20e31] [cursor=pointer]:
+            - /url: pages/combo.html#hop-qua-6-chai
+          - link "Thùng 12 chai" [ref=f20e32] [cursor=pointer]:
+            - /url: pages/combo.html#thung-12-chai
+          - link "Theo dõi định kỳ" [ref=f20e33] [cursor=pointer]:
+            - /url: pages/combo.html
+          - strong [ref=f20e34]: ℹ️ Về YunCha
+          - link "Câu chuyện thương hiệu" [ref=f20e35] [cursor=pointer]:
+            - /url: pages/about.html
+          - link "Quy trình lên men" [ref=f20e36] [cursor=pointer]:
+            - /url: pages/about.html#process
+          - link "Linh vật Mén" [ref=f20e37] [cursor=pointer]:
+            - /url: pages/about.html
+          - link "Blog kiến thức trà" [ref=f20e38] [cursor=pointer]:
+            - /url: pages/blog/index.html
+        - link "Giới thiệu" [ref=f20e39] [cursor=pointer]:
+          - /url: pages/about.html
+        - link "Blog" [ref=f20e40] [cursor=pointer]:
+          - /url: pages/blog/index.html
+        - link "Liên hệ" [ref=f20e41] [cursor=pointer]:
+          - /url: pages/contact.html
+        - link "Giỏ hàng" [ref=f20e42] [cursor=pointer]:
+          - /url: pages/cart.html
+        - link "Thanh toán" [ref=f20e43] [cursor=pointer]:
+          - /url: pages/checkout.html
+  - main [ref=f20e44]:
+    - region "Banner chính" [ref=f20e46]:
+      - generic [ref=f20e47]:
+        - article [ref=f20e48]:
+          - generic [ref=f20e52]:
+            - generic [ref=f20e53]: Trà lên men thủ công - Chai 330ml
+            - heading [level=1] [ref=f20e54]:
+              - text: YunCha
+              - emphasis [ref=f20e55]: Trà thơm, vị đượm
+            - paragraph [ref=f20e56]: Kombucha thủ công từ lá trà và trái cây bản địa. Vị tươi, gas nhẹ và dễ uống mỗi ngày.
+            - generic [ref=f20e57]:
+              - link "Khám phá ngay" [ref=f20e58] [cursor=pointer]:
+                - /url: pages/shop.html
+              - link "Câu chuyện YunCha" [ref=f20e59] [cursor=pointer]:
+                - /url: pages/about.html
+        - article:
+          - generic:
+            - generic:
+              - generic: Dứa mật - Xoài - Thanh long - Oải hương
+              - heading [level=1]:
+                - text: 4 vị kombucha
+                - emphasis: Đặc trưng bản địa
+              - paragraph: Mỗi chai là một lớp hương vị riêng, từ chua ngọt thanh mát đến thảo mộc nhẹ nhàng.
+              - generic:
+                - link:
+                  - /url: pages/shop.html
+                  - text: Chọn vị yêu thích
+                - link:
+                  - /url: pages/about.html#process
+                  - text: Tìm hiểu thêm
+        - article:
+          - generic:
+            - generic:
+              - generic: Tự nhiên - Lên men chậm
+              - heading [level=1]:
+                - text: Thuần khiết
+                - emphasis: Từ thiên nhiên
+              - paragraph: Nguyên liệu chọn lọc, công thức gọn và từng mẻ được theo dõi để giữ vị ổn định.
+              - generic:
+                - link:
+                  - /url: pages/shop.html
+                  - text: Đặt hàng ngay
+                - link:
+                  - /url: pages/blog/index.html
+                  - text: Đọc blog
+      - button "Slide trước" [ref=f20e60] [cursor=pointer]: ‹
+      - button "Slide sau" [ref=f20e61] [cursor=pointer]: ›
+      - tablist [ref=f20e62]:
+        - tab "Slide 1" [selected] [ref=f20e63] [cursor=pointer]
+        - tab "Slide 2" [ref=f20e64] [cursor=pointer]
+        - tab "Slide 3" [ref=f20e65] [cursor=pointer]
+    - generic [ref=f20e67]:
+      - generic [ref=f20e68]:
+        - heading "Chọn vị hợp gu của bạn" [level=2] [ref=f20e69]
+        - paragraph [ref=f20e70]: Trái cây rõ vị, trà sạch và gas tự nhiên trong mỗi chai 330ml.
+      - generic [ref=f20e72]:
+        - article [ref=f20e73]:
+          - link [ref=f20e74] [cursor=pointer]:
+            - /url: pages/product.html?id=dua-nhai
+            - img "Kombucha Dứa Mật Hoa Nhài" [ref=f20e75]
+          - generic [ref=f20e76]:
+            - generic [ref=f20e77]: 330ml / Dứa, mật ong, hoa nhài
+            - heading [level=3] [ref=f20e78]:
+              - link "Kombucha Dứa Mật Hoa Nhài" [ref=f20e79] [cursor=pointer]:
+                - /url: pages/product.html?id=dua-nhai
+            - generic [ref=f20e80]: 75.000đ
+            - generic [ref=f20e82]:
+              - link "Xem vị" [ref=f20e84] [cursor=pointer]:
+                - /url: pages/product.html?id=dua-nhai
+              - button "Thêm vào giỏ" [ref=f20e85] [cursor=pointer]
+        - article [ref=f20e86]:
+          - link [ref=f20e87] [cursor=pointer]:
+            - /url: pages/product.html?id=xoai-chanh-day
+            - img "Kombucha Xoài Chanh Dây" [ref=f20e88]
+          - generic [ref=f20e89]:
+            - generic [ref=f20e90]: 330ml / Xoài chín, chanh dây
+            - heading [level=3] [ref=f20e91]:
+              - link "Kombucha Xoài Chanh Dây" [ref=f20e92] [cursor=pointer]:
+                - /url: pages/product.html?id=xoai-chanh-day
+            - generic [ref=f20e93]: 75.000đ
+            - generic [ref=f20e95]:
+              - link "Xem vị" [ref=f20e97] [cursor=pointer]:
+                - /url: pages/product.html?id=xoai-chanh-day
+              - button "Thêm vào giỏ" [ref=f20e98] [cursor=pointer]
+        - article [ref=f20e99]:
+          - link [ref=f20e100] [cursor=pointer]:
+            - /url: pages/product.html?id=thanh-long-vai
+            - img "Kombucha Thanh Long Vải" [ref=f20e101]
+          - generic [ref=f20e102]:
+            - generic [ref=f20e103]: 330ml / Thanh long đỏ, vải
+            - heading [level=3] [ref=f20e104]:
+              - link "Kombucha Thanh Long Vải" [ref=f20e105] [cursor=pointer]:
+                - /url: pages/product.html?id=thanh-long-vai
+            - generic [ref=f20e106]: 75.000đ
+            - generic [ref=f20e108]:
+              - link "Xem vị" [ref=f20e110] [cursor=pointer]:
+                - /url: pages/product.html?id=thanh-long-vai
+              - button "Thêm vào giỏ" [ref=f20e111] [cursor=pointer]
+        - article [ref=f20e112]:
+          - link [ref=f20e113] [cursor=pointer]:
+            - /url: pages/product.html?id=oai-huong-viet-quat
+            - img "Kombucha Oải Hương Việt Quất" [ref=f20e114]
+          - generic [ref=f20e115]:
+            - generic [ref=f20e116]: 330ml / Oải hương, việt quất
+            - heading [level=3] [ref=f20e117]:
+              - link "Kombucha Oải Hương Việt Quất" [ref=f20e118] [cursor=pointer]:
+                - /url: pages/product.html?id=oai-huong-viet-quat
+            - generic [ref=f20e119]: 75.000đ
+            - generic [ref=f20e121]:
+              - link "Xem vị" [ref=f20e123] [cursor=pointer]:
+                - /url: pages/product.html?id=oai-huong-viet-quat
+              - button "Thêm vào giỏ" [ref=f20e124] [cursor=pointer]
+      - link "Khám phá tất cả sản phẩm" [ref=f20e126] [cursor=pointer]:
+        - /url: pages/shop.html
+        - text: Khám phá tất cả sản phẩm
+        - generic [ref=f20e127]: →
+    - generic [ref=f20e128]:
+      - img "Bình kombucha đang được lên men" [ref=f20e130]
+      - generic [ref=f20e131]:
+        - heading "Trà, trái cây và một chút kiên nhẫn." [level=2] [ref=f20e132]
+        - paragraph [ref=f20e133]: Chúng tôi giữ công thức ngắn gọn để mùi trà và vị trái cây không bị che lấp. Từng mẻ được theo dõi chậm, chiết rót lạnh và giao khi hương vị đang tươi nhất.
+        - link "Đọc câu chuyện YunCha" [ref=f20e134] [cursor=pointer]:
+          - /url: pages/about.html
+          - text: Đọc câu chuyện YunCha
+          - generic [ref=f20e135]: →
+    - generic [ref=f20e137]:
+      - generic [ref=f20e138]:
+        - heading "Ba bước cho một vị cân bằng" [level=2] [ref=f20e139]
+        - paragraph [ref=f20e140]: Không làm quá nhiều thứ cùng lúc. Mỗi bước chỉ để giữ chai kombucha tươi và dễ uống.
+      - generic [ref=f20e142]:
+        - article [ref=f20e143]:
+          - generic [ref=f20e144]: "01"
+          - generic [ref=f20e146]:
+            - heading "Chọn trà và trái cây" [level=3] [ref=f20e147]
+            - paragraph [ref=f20e148]: Dùng lá trà có vị sạch, kết hợp trái cây theo mùa để giữ mùi tự nhiên.
+        - article [ref=f20e149]:
+          - generic [ref=f20e150]: "02"
+          - generic [ref=f20e152]:
+            - heading "Lên men chậm" [level=3] [ref=f20e153]
+            - paragraph [ref=f20e154]: Quá trình lên men được theo dõi từng mẻ để vị chua, gas và độ ngọt ổn định.
+        - article [ref=f20e155]:
+          - generic [ref=f20e156]: "03"
+          - generic [ref=f20e158]:
+            - heading "Chiết rót lạnh" [level=3] [ref=f20e159]
+            - paragraph [ref=f20e160]: Sản phẩm hoàn thiện được đóng chai và bảo quản lạnh để giữ hương vị tươi.
+    - generic [ref=f20e161]:
+      - generic [ref=f20e162]:
+        - img "Kombucha oải hương dùng lạnh" [ref=f20e163]
+        - generic [ref=f20e165]:
+          - heading "Mở tủ lạnh. Chọn vị theo mood." [level=2] [ref=f20e166]: Mở tủ lạnh.Chọn vị theo mood.
+          - paragraph [ref=f20e167]: Từ hộp thử 4 vị đến thùng dùng cả tuần, chọn đúng số lượng cho nhịp sống của bạn.
+          - link "Chọn combo" [ref=f20e168] [cursor=pointer]:
+            - /url: "#combo-picker"
+      - generic [ref=f20e169]:
+        - generic [ref=f20e170]:
+          - heading "Chọn cách bạn muốn thưởng thức" [level=3] [ref=f20e171]
+          - paragraph [ref=f20e172]: Giá tốt hơn mua lẻ và miễn phí giao hàng từ 199.000đ.
+        - generic [ref=f20e174]:
+          - article [ref=f20e175]:
+            - img "Combo Thử 4 Vị" [ref=f20e176]
+            - generic [ref=f20e177]:
+              - heading "Combo Thử 4 Vị" [level=3] [ref=f20e178]
+              - paragraph [ref=f20e179]: 4 chai 330ml
+              - generic [ref=f20e180]:
+                - generic [ref=f20e181]: 260.000đ
+                - generic [ref=f20e182]: 300.000đ
+              - button "Chọn combo" [ref=f20e183] [cursor=pointer]
+          - article [ref=f20e184]:
+            - img "Hộp Quà 6 Chai" [ref=f20e185]
+            - generic [ref=f20e186]:
+              - heading "Hộp Quà 6 Chai" [level=3] [ref=f20e187]
+              - paragraph [ref=f20e188]: 6 chai 330ml
+              - generic [ref=f20e189]:
+                - generic [ref=f20e190]: 390.000đ
+                - generic [ref=f20e191]: 450.000đ
+              - button "Chọn combo" [ref=f20e192] [cursor=pointer]
+          - article [ref=f20e193]:
+            - img "Thùng 12 Chai" [ref=f20e194]
+            - generic [ref=f20e195]:
+              - heading "Thùng 12 Chai" [level=3] [ref=f20e196]
+              - paragraph [ref=f20e197]: 12 chai 330ml
+              - generic [ref=f20e198]:
+                - generic [ref=f20e199]: 840.000đ
+                - generic [ref=f20e200]: 900.000đ
+              - button "Chọn combo" [ref=f20e201] [cursor=pointer]
+        - link "Xem chi tiết các combo" [ref=f20e202] [cursor=pointer]:
+          - /url: pages/combo.html
+          - text: Xem chi tiết các combo
+          - generic [ref=f20e203]: →
+    - generic [ref=f20e205]:
+      - generic [ref=f20e206]:
+        - generic [ref=f20e207]:
+          - heading "Hiểu thứ bạn đang uống" [level=2] [ref=f20e208]
+          - paragraph [ref=f20e209]: Kiến thức ngắn gọn về kombucha, cách bảo quản và chọn vị phù hợp.
+        - link "Xem tất cả bài viết" [ref=f20e210] [cursor=pointer]:
+          - /url: pages/blog/index.html
+          - text: Xem tất cả bài viết
+          - generic [ref=f20e211]: →
+      - generic [ref=f20e213]:
+        - article [ref=f20e214]:
+          - link [ref=f20e215] [cursor=pointer]:
+            - /url: pages/blog/post.html?id=kombucha-la-gi
+            - img "Kombucha là gì?" [ref=f20e216]
+          - generic [ref=f20e217]:
+            - text: 18/07/2026
+            - heading "Kombucha là gì?" [level=3] [ref=f20e218]
+            - paragraph [ref=f20e219]: Một cách hiểu ngắn gọn về trà lên men, SCOBY, độ gas tự nhiên và cách uống hợp lý.
+            - link "Đọc bài" [ref=f20e220] [cursor=pointer]:
+              - /url: pages/blog/post.html?id=kombucha-la-gi
+        - article [ref=f20e221]:
+          - link [ref=f20e222] [cursor=pointer]:
+            - /url: pages/blog/post.html?id=quy-trinh-len-men
+            - img "Bên trong một mẻ lên men YunCha" [ref=f20e223]
+          - generic [ref=f20e224]:
+            - text: 12/07/2026
+            - heading "Bên trong một mẻ lên men YunCha" [level=3] [ref=f20e225]
+            - paragraph [ref=f20e226]: Từ lá trà, men cái đến lúc đóng chai, mỗi bước đều ảnh hưởng đến vị cuối.
+            - link "Đọc bài" [ref=f20e227] [cursor=pointer]:
+              - /url: pages/blog/post.html?id=quy-trinh-len-men
+        - article [ref=f20e228]:
+          - link [ref=f20e229] [cursor=pointer]:
+            - /url: pages/blog/post.html?id=chon-vi-kombucha
+            - img "Chọn vị YunCha theo ngày của bạn" [ref=f20e230]
+          - generic [ref=f20e231]:
+            - text: 05/07/2026
+            - heading "Chọn vị YunCha theo ngày của bạn" [level=3] [ref=f20e232]
+            - paragraph [ref=f20e233]: Dứa cho ngày cần tỉnh táo, xoài cho bữa vui, thanh long vải cho buổi nóng và oải hương cho lúc muốn chậm lại.
+            - link "Đọc bài" [ref=f20e234] [cursor=pointer]:
+              - /url: pages/blog/post.html?id=chon-vi-kombucha
+  - contentinfo [ref=f20e236]:
+    - generic [ref=f20e237]:
+      - generic [ref=f20e238]:
+        - link [ref=f20e239] [cursor=pointer]:
+          - /url: index.html
+          - img "YunCha" [ref=f20e240]
+        - paragraph [ref=f20e241]: Kombucha 330ml từ lá trà và trái cây bản địa. Hương vị tươi, cân bằng và dễ uống hằng ngày.
+      - generic [ref=f20e242]:
+        - heading "Cửa hàng" [level=3] [ref=f20e243]
+        - link "Sản phẩm" [ref=f20e244] [cursor=pointer]:
+          - /url: pages/shop.html
+        - link "Combo" [ref=f20e245] [cursor=pointer]:
+          - /url: pages/combo.html
+        - link "Giỏ hàng" [ref=f20e246] [cursor=pointer]:
+          - /url: pages/cart.html
+        - link "Thanh toán" [ref=f20e247] [cursor=pointer]:
+          - /url: pages/checkout.html
+      - generic [ref=f20e248]:
+        - heading "Thông tin" [level=3] [ref=f20e249]
+        - link "Câu chuyện" [ref=f20e250] [cursor=pointer]:
+          - /url: pages/about.html
+        - link "Blog" [ref=f20e251] [cursor=pointer]:
+          - /url: pages/blog/index.html
+        - link "Đổi trả" [ref=f20e252] [cursor=pointer]:
+          - /url: pages/policies/returns.html
+        - link "Vận chuyển" [ref=f20e253] [cursor=pointer]:
+          - /url: pages/policies/shipping.html
+        - link "Bảo mật" [ref=f20e254] [cursor=pointer]:
+          - /url: pages/policies/privacy.html
+      - generic [ref=f20e255]:
+        - heading "Liên hệ" [level=3] [ref=f20e256]
+        - paragraph [ref=f20e257]: 149 Đường số 1, Phường Bình Trị Đông, TP. HCM
+        - link "0868 002 403" [ref=f20e258] [cursor=pointer]:
+          - /url: tel:0868002403
+        - link "hello@yuncha.vn" [ref=f20e259] [cursor=pointer]:
+          - /url: mailto:hello@yuncha.vn
+        - paragraph [ref=f20e260]: "Thứ 2-7: 8:00-20:00. Chủ nhật: 9:00-18:00"
+    - generic [ref=f20e261]: © 2026 YunCha. Bảo quản lạnh theo hướng dẫn trên chai.
